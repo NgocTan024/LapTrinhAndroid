@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "179455810992",
+    "project_id": "trippic-7e404",
+    "storage_bucket": "trippic-7e404.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179455810992:android:1415392167dc8617cd0a75",
+        "android_client_info": {
+          "package_name": "com.tanbui.trippic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFey-M09Go24PC5nk4nmGr6YQjeSGZ08M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
